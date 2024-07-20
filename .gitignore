@@ -1,0 +1,20 @@
+# dependencies
+node_modules/
+backend/node_modules/
+mobile/node_modules/
+
+# Expo / Mobile build outputs
+mobile/.expo/
+mobile/dist/
+mobile/web-build/
+mobile/expo-env.d.ts
+
+# Metro
+mobile/.metro-health-check*
+
+# Environments & secrets
+backend/.env
+.env*.local
+
+# OS files
+.DS_Store
